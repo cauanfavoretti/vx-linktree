@@ -105,13 +105,13 @@ export default function App() {
             <motion.article className="path-card learn" initial={{ opacity: 0, y: reduceMotion ? 0 : 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .12, duration: .4 }}>
               <img className="card-photo" src={content.photo} alt=""/>
               <div className="photo-shade"/>
-              <div className="card-content"><div className="card-kicker"><img className="card-logo" src="/vx-logo.png" alt="VX"/> PARA SUA EMPRESA</div><h3>Seu comercial.<br/><span>Em outro nível.</span></h3><p>Treinamentos e implantação<br className="desktop-break"/> para estruturar seu comercial.</p></div>
-              {cta('vx', 'VX', <>Quero estruturar minha empresa</>)}
+              <div className="card-content"><div className="card-kicker"><img className="card-logo" src="/vx-logo.png" alt="VX"/> PARA EMPRESÁRIOS</div><h3>Estruture seu comercial.<br/><span>Venda com previsibilidade.</span></h3><p>Implantamos processos, tecnologia e gestão comercial para sua empresa vender mais e crescer de forma previsível.</p></div>
+              {cta('vx', 'VX', <>Quero estruturar meu comercial</>)}
             </motion.article>
             <motion.article className="path-card business" initial={{ opacity: 0, y: reduceMotion ? 0 : 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .2, duration: .4 }}>
               <MethodXVisual reduced={reduceMotion}/>
-              <div className="card-content"><div className="card-kicker"><GraduationCap size={16}/> CURSOS · MÉTODO X</div><h3>Vender mais.<br/><span>Começa em você.</span></h3><p>Conheça o curso para desenvolver<br className="desktop-break"/> suas habilidades em vendas.</p></div>
-              {cta('courses', 'Cursos · Método X', <>Quero conhecer o Método X</>)}
+              <div className="card-content"><div className="card-kicker"><GraduationCap size={16}/> VX · PARA VENDEDORES E GESTORES</div><h3>Vender não é talento.<br/><span>É processo.</span></h3><p>Aprenda técnicas, estratégias e processos para vender mais, liderar equipes comerciais e alcançar melhores resultados.</p></div>
+              {cta('courses', 'Cursos · Método X', <>Quero aprender a vender mais</>)}
             </motion.article>
           </div>
         </section>
